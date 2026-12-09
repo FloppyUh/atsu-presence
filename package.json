@@ -1,0 +1,29 @@
+{
+  "name": "atsu-presence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read atsu.moe in a desktop window and show what you're reading as Discord Rich Presence",
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "electron",
+    "manga",
+    "manhwa",
+    "atsu"
+  ],
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/logic.test.js",
+    "test:live": "node --test test/live.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1"
+  },
+  "devDependencies": {
+    "electron": "^45.3.0"
+  }
+}

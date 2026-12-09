@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+
+# your Discord Client ID
+config.json
+
+*.log
+.DS_Store
